@@ -12,3 +12,14 @@ A backend project for a social app built with Java and Spring Boot.
 - Spring Boot
 - Spring Data JPA
 - Maven
+
+  
+## API Example: List Comments
+
+Once the app is running locally, send a GET request to list comments:
+
+```bash
+curl.exe http://localhost:8080/comment/
+```
+
+The API returns a JSON array. If no comments have been added, the response is `[]`.
